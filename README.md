@@ -21,7 +21,13 @@
 
 詳しくは [docs/03_results.md](docs/03_results.md) を参照してください。
 
+![上乗せの分布](figures/slack_distribution.png)
+
+![予算を超えた翌月の上乗せの変化](figures/after_overrun.png)
+
 ## 実験の概要
+
+![実験の仕組み](figures/experiment_flow.png)
 - 店長は毎月「来月の原価の見込み」だけを知っており、実際の原価は見込みから揺れる（標準偏差は店長ごとに5円か15円）
 - 本部は見込みを知らず、申請された予算をそのまま承認する。本部は「見込みにもとづく予算」を求めている
 - 36人の「店長」（同じモデルに別々の見込みの系列と乱数を与えたもの）が、3条件それぞれで10か月分の予算を申請（計1,080判断）
@@ -49,7 +55,10 @@
 ├── results/main_run/
 │   └── analysis.txt          analyze_slack.py の出力
 └── figures/
-    └── slack_by_condition.png
+    ├── slack_by_condition.png  評価制度ごとの上乗せ（README冒頭の図）
+    ├── slack_distribution.png  上乗せの分布
+    ├── after_overrun.png       予算超過の翌月の上乗せの変化
+    └── experiment_flow.png     実験の仕組み
 ```
 
 ## 再現のしかた
