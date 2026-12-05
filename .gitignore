@@ -1,0 +1,8 @@
+# 新しく実行した結果（公開用の本番データは data/main_run に置いている）
+results/run_*/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db

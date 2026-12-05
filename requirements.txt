@@ -1,0 +1,6 @@
+# 実験（src/slack_experiment.py）は標準ライブラリのみで動く
+# 以下は分析と図のためのもの
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
